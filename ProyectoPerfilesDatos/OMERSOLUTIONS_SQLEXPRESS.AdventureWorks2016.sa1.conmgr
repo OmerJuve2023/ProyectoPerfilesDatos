@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="OMERSOLUTIONS_SQLEXPRESS.AdventureWorks2016.sa1"
+  DTS:DTSID="{0494FCAC-17A6-4B42-944B-C60EB4FF9B16}"
+  DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=OMERSOLUTIONS\SQLEXPRESS;User ID=sa;Initial Catalog=AdventureWorks2016;Trust Server Certificate=True;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAaHt6u/eJw0mTTABr240rfAAAAAACAAAAAAAQZgAAAAEAACAAAAB51qeeQyPNcsYSLUpFSiFpFiOGOkobOcNYuIxxPggv5wAAAAAOgAAAAAIAACAAAADK6oeiaVGAML6ZF3ujpCIwzeadi6Xr06UDmpY8wLhTc5AAAAA2TIv5WkzcMXhhbW/IvHit3KWlBvyQpAVf19mAzVPM1AiaUF+OEJEx/Q5tVYrinCGvoKkez/FBYmeRU0bGKg0iB2SxFeCQeVI2v9j8r0CzEZfgPM0BdCilLOLeNJEIHnLdWkJn8ZK551GpK1XBTCm59+Vj6BxkUXT2Kf+i5UyO36IcxXxUwczcVam6gr4nXXBAAAAABs3LnCsN/BOW3RC7wCAPaTH9iHqLzAJTe9hoBSAevfBut7mYKYM0k7KRdkre+ISdQmJk4nJTFbyogoFb+8n/Hw==</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

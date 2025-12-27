@@ -1,0 +1,107 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/27/2025 8:11:58 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="OMERSOLUTIONS"
+  DTS:CreatorName="OMERSOLUTIONS\omerS"
+  DTS:DTSID="{7BDDBE8C-9870-419C-94BE-4F1314100FD4}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="3082"
+  DTS:ObjectName="ProfileEmployeeData"
+  DTS:PackageType="5"
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{B114A58C-A8C3-464D-9CF2-BA588906D222}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Employee_Profile.xml]"
+      DTS:CreationName="FILE"
+      DTS:DTSID="{25F8F6C9-AB70-4FC8-9BB8-7D4708569C50}"
+      DTS:ObjectName="Employee_Profile.xml">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:FileUsageType="1"
+          DTS:ConnectionString="C:\Users\Public\08 Recursos\08 Recursos\Laboratorio 1\Employee_Profile.xml" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[OMERSOLUTIONS\SQLEXPRESS.sa]"
+      DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      DTS:DTSID="{FC29EE77-1CC5-4B07-987B-914CC7409B92}"
+      DTS:ObjectName="OMERSOLUTIONS\SQLEXPRESS.sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=OMERSOLUTIONS\SQLEXPRESS;User ID=sa;Initial Catalog=AdventureWorks2016;TrustServerCertificate=True;Application Name=SSIS-ProfileEmployeeData-{FC29EE77-1CC5-4B07-987B-914CC7409B92}OMERSOLUTIONS\SQLEXPRESS.sa;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAaHt6u/eJw0mTTABr240rfAAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACcZ2AbVqbLmoBP/eSAw15BTVvbx4DBH1HcnsyYBDjceAAAAAAOgAAAAAIAACAAAAAZDwtrglbHZIdvvPPuc2JEYENVZYAv8Y97ENnVvYdsQjAAAADUT4+X0He7lwss8Xfw1+8kPEZ2e09Y5HxIr0XoCxy1tst+ndMeczhitNBLKza5MohAAAAAVVPyZDkV75sq5LstZLFPwJt1oUqYVg1j7Xzn/Tw+N7GHVquUyZgzmQz7sSOjQQhVsUNIERhb7HIrZKZiSUA1pw</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Tarea de generación de perfiles de datos"
+      DTS:CreationName="Microsoft.DataProfilingTask"
+      DTS:Description="Tarea de generación de perfiles de datos"
+      DTS:DTSID="{5280F903-7F73-4709-B865-798F92DBA6CD}"
+      DTS:ExecutableType="Microsoft.DataProfilingTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Tarea de generación de perfiles de datos"
+      DTS:TaskContact="Data Profiling Task; Microsoft Corporation; SQL Server 2025; (c) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <DataProfilingTaskData
+          Destination="Employee_Profile.xml">
+          <ProfileInput><![CDATA[<?xml version="1.0" encoding="utf-16"?>
+<DataProfile xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/sqlserver/2008/DataDebugger/">
+  <ProfileVersion>1.0</ProfileVersion>
+  <DataSources />
+  <DataProfileInput>
+    <ProfileMode>Exact</ProfileMode>
+    <Timeout>0</Timeout>
+    <Requests>
+      <ColumnLengthDistributionProfileRequest ID="LengthDistReq">
+        <DataSourceID>{FC29EE77-1CC5-4B07-987B-914CC7409B92}</DataSourceID>
+        <Table Schema="Sales" Table="vSalesPerson" />
+        <Column IsWildCard="true" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+      </ColumnLengthDistributionProfileRequest>
+    </Requests>
+  </DataProfileInput>
+  <DataProfileOutput>
+    <Profiles />
+  </DataProfileOutput>
+</DataProfile>]]></ProfileInput>
+        </DataProfilingTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
+<!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
+<!--El paquete podrá cargarse normalmente, pero se perderá la información de diseño anterior y el diseñador reorganizará los elementos automáticamente en la superficie de diseño.-->
+<Objects
+  Version="8">
+  <!--Cada uno de los nodos siguientes contiene propiedades que no afectan al comportamiento en tiempo de ejecución.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="279,42"
+          Id="Package\Tarea de generación de perfiles de datos"
+          TopLeft="310.5,149.5" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
